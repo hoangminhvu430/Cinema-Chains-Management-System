@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>DAL</RootNamespace>
+    <AssemblyName>DAL</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cinema_Chains.cs">
+      <DependentUpon>Cinema_Chains.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Cinema_Chains.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cinema_Chains.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="DAL_BangLuong.cs" />
+    <Compile Include="DAL_ChamCong.cs" />
+    <Compile Include="dal_ChiTietCombo.cs" />
+    <Compile Include="DAL_ChiTietHoaDonCombo.cs" />
+    <Compile Include="DAL_ChiTietHoaDonDoAn.cs" />
+    <Compile Include="DAL_ChiTietHoaDonVe.cs" />
+    <Compile Include="DAL_ChiTietPhieuNhap.cs" />
+    <Compile Include="dal_Combo.cs" />
+    <Compile Include="DAL_DoanhThu.cs" />
+    <Compile Include="dal_GiayPhep.cs" />
+    <Compile Include="DAL_HoaDonDoAn.cs" />
+    <Compile Include="DAL_HoaDonVe.cs" />
+    <Compile Include="DAL_HopDong.cs" />
+    <Compile Include="dal_KetNoi.cs" />
+    <Compile Include="DAL_KhachHang.cs" />
+    <Compile Include="DAL_Kho.cs" />
+    <Compile Include="DAL_KhuyenMai.cs" />
+    <Compile Include="DAL_LichChieu.cs" />
+    <Compile Include="DAL_LichChieu_Full.cs" />
+    <Compile Include="DAL_MatHang.cs" />
+    <Compile Include="DAL_NhaCungCap.cs" />
+    <Compile Include="DAL_NhanVien.cs" />
+    <Compile Include="DAL_NhapHang.cs" />
+    <Compile Include="DAL_NhaPhanPhoi.cs" />
+    <Compile Include="DAL_PhanPhoiPhim.cs" />
+    <Compile Include="DAL_Phim.cs" />
+    <Compile Include="DAL_Phong.cs" />
+    <Compile Include="DAL_Rap.cs" />
+    <Compile Include="DAL_TheLoai.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Cinema_Chains.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>Cinema_Chains.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Cinema_Chains.dbml.layout">
+      <DependentUpon>Cinema_Chains.dbml</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DTO\DTO.csproj">
+      <Project>{8c3acdca-cab9-44c4-af28-a2faee76d9c1}</Project>
+      <Name>DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

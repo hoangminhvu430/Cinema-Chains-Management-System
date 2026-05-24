@@ -1,0 +1,187 @@
+﻿using BUL;
+using CrystalDecisions.Shared.Json;
+using DAL;
+using DTO;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Cinema_Chains
+{
+    public partial class Frm_BangLuong : Form
+    {
+        BUL_BangLuong bulBL = new BUL_BangLuong();
+        BUS_NhanVien busNV = new BUS_NhanVien();
+        public Frm_BangLuong()
+        {
+            InitializeComponent();
+        }
+
+        private void Frm_BangLuong_Load(object sender, EventArgs e)
+        {
+            LoadNhanVien();
+            // mặc định chọn tháng hiện tại
+            dtpThang.Value = DateTime.Today;
+            // đảm bảo tạo bảng lương cho tháng hiện tại
+            bulBL.TinhVaLuuTheoThang(dtpThang.Value.Month, dtpThang.Value.Year);
+            LoadData();
+        }
+
+        private void LoadNhanVien()
+        {
+            cboNhanVien.DataSource = busNV.GetDanhSachNhanVien();
+            cboNhanVien.DisplayMember = "HoTen";
+            cboNhanVien.ValueMember = "MaNV";
+            cboNhanVien.SelectedIndex = -1;
+        }
+
+        private void LoadData()
+        {
+            int thang = dtpThang.Value.Month;
+            int nam = dtpThang.Value.Year;
+            var list = bulBL.LayTheoThang(thang, nam);
+            dgvBangLuong.DataSource = list;
+            // hiển thị format các cột nếu cần
+
+            // cập nhật tổng tiền và số ngày công khi chọn nhân viên
+            if (cboNhanVien.SelectedItem is DTO_NhanVien nv)
+            {
+                var item = list.FirstOrDefault(x => x.MaNV == nv.MaNV);
+                if (item != null)
+                {
+                    txtSoNgayCong.Text = item.SoNgayCong.ToString();
+                    lbTongTien.Text = item.LuongTong.ToString("#,##0") + " đ";
+                }
+                else
+                {
+                    txtSoNgayCong.Clear();
+                    lbTongTien.Text = "0";
+                }
+            }
+        }
+
+        private void UpdateMaNV()
+        {
+            try
+            {
+                if (cboNhanVien.SelectedItem is DTO_NhanVien nv)
+                    lbMaNV.Text = nv.NVID;
+            }
+            catch
+            {
+                lbMaNV.Text = "";
+            }
+        }
+
+
+        private void btnTinhLuong_Click(object sender, EventArgs e)
+        {
+            int thang = dtpThang.Value.Month;
+            int nam = dtpThang.Value.Year;
+            var rs = bulBL.TinhVaLuuTheoThang(thang, nam);
+            if (rs)
+            {
+                MessageBox.Show("Tính lương và lưu thành công", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                LoadData();
+            }
+            else
+            {
+                MessageBox.Show("Tính lương thất bại", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void LamMoiForm()
+        {
+            cboNhanVien.SelectedIndex = -1;
+            lbMaNV.Text = "";
+            txtSoNgayCong.Clear();
+            lbTongTien.Text = "0";
+        }
+
+        private void btnEdit_Click(object sender, EventArgs e)
+        {
+            // Cho phép chỉnh sửa thủ công lương của dòng đã chọn
+            if (dgvBangLuong.CurrentRow == null) return;
+            var dto = dgvBangLuong.CurrentRow.DataBoundItem as DTO_BangLuong;
+            if (dto == null) return;
+
+            // Nhập lương mới
+            string input = Microsoft.VisualBasic.Interaction.InputBox("Nhập lương mới:", "Chỉnh sửa lương", dto.LuongTong.ToString());
+            if (decimal.TryParse(input, out decimal newValDecimal))
+            {
+                dto.LuongTong = (float)newValDecimal;
+                // Lưu thay đổi
+                var dal = new DAL_BangLuong();
+                dal.LuuBangLuong(dto);
+                LoadData();
+            }
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+            // Xóa bản ghi bảng lương (nếu cần)
+            // TODO: implement nếu DB có hỗ trợ xóa
+        }
+
+        private void btnLamMoi_Click(object sender, EventArgs e)
+        {
+            LamMoiForm();
+            LoadData();
+        }
+
+        private void dgvBangLuong_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0) return;
+            var dto = dgvBangLuong.Rows[e.RowIndex].DataBoundItem as DTO_BangLuong;
+            if (dto == null) return;
+
+            // chọn nhân viên combobox
+            cboNhanVien.SelectedValue = dto.MaNV;
+            lbMaNV.Text = dto.NVID;
+
+            txtSoNgayCong.Text = dto.SoNgayCong.ToString();
+            lbTongTien.Text = dto.LuongTong.ToString("#,##0") + " đ";
+        }
+
+        private void cboNhanVien_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            UpdateMaNV();
+            // cập nhật hiển thị theo nhân viên
+            if (cboNhanVien.SelectedItem is DTO_NhanVien nv)
+            {
+                int thang = dtpThang.Value.Month;
+                int nam = dtpThang.Value.Year;
+                var list = bulBL.LayTheoThang(thang, nam);
+                var item = list.FirstOrDefault(x => x.MaNV == nv.MaNV);
+                if (item != null)
+                {
+                    txtSoNgayCong.Text = item.SoNgayCong.ToString();
+                    lbTongTien.Text = item.LuongTong.ToString("#,##0") + " đ";
+                }
+                else
+                {
+                    txtSoNgayCong.Clear();
+                    lbTongTien.Text = "0";
+                }
+            }
+        }
+
+        private void btnIn_Click(object sender, EventArgs e)
+        {
+            // In báo cáo: có thể mở form report
+        }
+
+        private void dtpThang_ValueChanged(object sender, EventArgs e)
+        {
+            // Khi đổi tháng, tự động tạo bảng lương cho tháng và load
+            bulBL.TinhVaLuuTheoThang(dtpThang.Value.Month, dtpThang.Value.Year);
+            LoadData();
+        }
+    }
+}

@@ -1,0 +1,214 @@
+﻿using DTO;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DAL
+{
+    public class DAL_BangLuong
+    {
+        private readonly Cinema_ChainsDataContext db = dal_KetNoi.GetDataContext();
+
+        // Tính lương cho 1 nhân viên theo tháng
+        public DTO_BangLuong TinhBangLuongChoNhanVien(int maNV, int thang, int nam)
+        {
+            // Lấy hợp đồng gần nhất để lấy lương cơ bản
+            var hopDong = db.HopDongs.Where(h => h.MaNV == maNV)
+                                     .OrderByDescending(h => h.MaHDLD)
+                                     .FirstOrDefault();
+            decimal luongCoBan = 0m;
+            if (hopDong != null)
+                luongCoBan = hopDong.LuongCoBan;
+
+            // Lấy các chấm công trong tháng
+            var chams = db.ChamCongs.Where(c => c.MaNV == maNV && c.Ngay.Month == thang && c.Ngay.Year == nam).ToList();
+
+            int soNgayCong = 0;
+            double tongGioLamTheoCa = 0.0; // giờ do ca làm
+            double tongGioTangCa = 0.0; // giờ tăng ca
+            int tongPhutTre = 0;
+
+            foreach (var c in chams)
+            {
+                string trangThai = c.TrangThai ?? "";
+                string ca = c.CaLam ?? "";
+
+                // Xác định có đi làm hay không
+                bool coMat = trangThai.ToLower().Contains("có mặt") || trangThai.ToLower().Contains("co mat") || trangThai.ToLower().Contains("present");
+                if (coMat)
+                {
+                    soNgayCong++;
+                    // ca sáng/chiều/tối 4 giờ, fulltime 8 giờ
+                    if (ca.ToLower().Contains("full"))
+                        tongGioLamTheoCa += 8.0;
+                    else
+                        tongGioLamTheoCa += 4.0;
+                }
+
+                // tăng ca
+                try
+                {
+                    tongGioTangCa += (double)(c.TongGioTangCa ?? 0f);
+                }
+                catch
+                {
+                    // nếu kiểu DB khác
+                }
+
+                try
+                {
+                    tongPhutTre += c.TongPhutTre ?? 0;
+                }
+                catch
+                {
+                }
+            }
+
+            double tongSoGioLam = tongGioLamTheoCa + tongGioTangCa;
+
+            // Giả sử 1 tháng chuẩn = 26 ngày * 8 giờ = 208 giờ
+            double gioChuanTrongThang = 26.0 * 8.0;
+            double hourlyRate = gioChuanTrongThang > 0 ? (double)luongCoBan / gioChuanTrongThang : 0.0;
+
+            // Tính lương: giờ làm * hourlyRate
+            double luong = hourlyRate * tongSoGioLam;
+
+            // Trừ trễ: quy về giờ, trừ theo hourlyRate
+            double truTruocTre = (double)tongPhutTre / 60.0 * hourlyRate;
+            luong -= truTruocTre;
+
+            var dto = new DTO_BangLuong
+            {
+                MaNV = maNV,
+                Thang = thang,
+                Nam = nam,
+                SoNgayCong = soNgayCong,
+                TongSoGioLam = (float)tongSoGioLam,
+                TongGioTangCa = (float)tongGioTangCa,
+                TongPhutTre = tongPhutTre,
+                LuongTong = (float)luong
+            };
+
+            // Lấy thông tin tên và NVID
+            var nv = db.NhanViens.FirstOrDefault(n => n.MaNV == maNV);
+            if (nv != null)
+            {
+                dto.TenNV = nv.HoTen;
+                dto.NVID = nv.NVID;
+            }
+
+            return dto;
+        }
+
+        // Lưu hoặc cập nhật bảng lương cho 1 nhân viên theo tháng
+        public bool LuuBangLuong(DTO_BangLuong dto)
+        {
+            try
+            {
+                var exist = db.BangLuongs.FirstOrDefault(b => b.MaNV == dto.MaNV && b.Thang == dto.Thang && b.Nam == dto.Nam);
+                if (exist != null)
+                {
+                    // Cập nhật các trường nếu có
+                    exist.TongGioTangCa = (decimal)dto.TongGioTangCa;
+                    exist.TongPhutTre = dto.TongPhutTre;
+                    exist.SoNgayCong = dto.SoNgayCong;
+                    exist.TongSoGioLam = (decimal)dto.TongSoGioLam;
+                    exist.LuongTong = (decimal)dto.LuongTong;
+                }
+                else
+                {
+                    BangLuong b = new BangLuong();
+                    b.MaNV = dto.MaNV;
+                    b.Thang = dto.Thang;
+                    b.Nam = dto.Nam;
+                    b.TongGioTangCa = (decimal)dto.TongGioTangCa;
+                    b.TongPhutTre = dto.TongPhutTre;
+                    b.SoNgayCong = dto.SoNgayCong;
+                    b.TongSoGioLam = (decimal)dto.TongSoGioLam;
+                    b.LuongTong = (decimal)dto.LuongTong;
+
+                    db.BangLuongs.InsertOnSubmit(b);
+                }
+
+                db.SubmitChanges();
+                return true;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Lỗi LuuBangLuong: " + ex.Message);
+                return false;
+            }
+        }
+
+        // Tính và lưu lương cho tất cả nhân viên theo tháng
+        public bool TinhVaLuuBangLuongTheoThang(int thang, int nam)
+        {
+            try
+            {
+                var nhanViens = db.NhanViens.ToList();
+                foreach (var nv in nhanViens)
+                {
+                    var dto = TinhBangLuongChoNhanVien(nv.MaNV, thang, nam);
+                    LuuBangLuong(dto);
+                }
+                return true;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Lỗi TinhVaLuuBangLuongTheoThang: " + ex.Message);
+                return false;
+            }
+        }
+
+        // Tính và lưu lương cho 1 nhân viên (hỗ trợ khi cập nhật chấm công)
+        public bool TinhVaLuuBangLuongChoNhanVien(int maNV, int thang, int nam)
+        {
+            try
+            {
+                var dto = TinhBangLuongChoNhanVien(maNV, thang, nam);
+                return LuuBangLuong(dto);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Lỗi TinhVaLuuBangLuongChoNhanVien: " + ex.Message);
+                return false;
+            }
+        }
+
+        // Lấy danh sách bảng lương theo tháng
+        public List<DTO_BangLuong> LayBangLuongTheoThang(int thang, int nam)
+        {
+            try
+            {
+                var qs = (from b in db.BangLuongs
+                          join nv in db.NhanViens on b.MaNV equals nv.MaNV
+                          where b.Thang == thang && b.Nam == nam
+                          orderby nv.HoTen
+                          select new DTO_BangLuong
+                          {
+                              MaLuong = b.MaLuong,
+                              MaNV = b.MaNV,
+                              Thang = b.Thang,
+                              Nam = b.Nam,
+                              SoNgayCong = b.SoNgayCong ?? 0,
+                              TongSoGioLam = (float? )b.TongSoGioLam ?? 0f,
+                              TongGioTangCa = (float? )b.TongGioTangCa ?? 0f,
+                              TongPhutTre = b.TongPhutTre ?? 0,
+                              LuongTong = (float? )b.LuongTong ?? 0f,
+                              TenNV = nv.HoTen,
+                              BLID = b.BLID,
+                              NVID = nv.NVID
+                          }).ToList();
+
+                return qs;
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Lỗi LayBangLuongTheoThang: " + ex.Message);
+                return new List<DTO_BangLuong>();
+            }
+        }
+    }
+}

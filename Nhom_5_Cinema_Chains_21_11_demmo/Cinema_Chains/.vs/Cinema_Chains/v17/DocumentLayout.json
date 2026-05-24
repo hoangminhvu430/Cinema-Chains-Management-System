@@ -1,0 +1,1597 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|d:\\netc#project\\nhom_5_cinema_chains_21_11_demmo\\cinema_chains\\dto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|d:\\netc#project\\nhom_5_cinema_chains_21_11_demmo\\cinema_chains\\bul\\bul_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuubangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuubangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuatbangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuatbangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuatbangluong.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuatbangluong.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuubangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuubangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_bangluong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_bangluong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_bangluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\cinema_chains.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\cinema_chains.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_chamcong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_giaodienadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_giaodienadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_giaodienadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_giaodienadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlyrap_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlyrap_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlyrap_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlyrap_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_phong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_rap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_rap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_rap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_rap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_kho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_kho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_kho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_kho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_doannuocuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_doannuocuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_doannuocuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_doannuocuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_datghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_datghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_datghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_datghe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_chitietcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_chitietcombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_combo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlykho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlykho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_giayphep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_giayphep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_giaodiennhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_giaodiennhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bus_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bus_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuhddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuhddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuhddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuhddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuatphieunhap.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuatphieunhap.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuathoadondoan.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuathoadondoan.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuatve.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuatve.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\xuattongdoanhthutrongnhieunam.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\xuattongdoanhthutrongnhieunam.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuchitiethddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuchitiethddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_reportviewxuatve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_reportviewxuatve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\cinemachains.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\cinemachains.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_chartthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_chartthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_chartthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_chartthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_thongtinchitietphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_thongtinchitietphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_giaodiennhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_giaodiennhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_hoadonve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_hoadonve.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_phim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_tracuuchitiethddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_tracuuchitiethddoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_reportviewxuathoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_reportviewxuathoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_reportviewxuathoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_reportviewxuathoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_quanlykho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_quanlykho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\bul\\bul_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bul_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_chitiethoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_chitiethoadoncombo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_hoadondoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_chamcong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_chamcong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\dal_hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dto\\dto_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3ACDCA-CAB9-44C4-AF28-A2FAEE76D9C1}|DTO\\DTO.csproj|solutionrelative:dto\\dto_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\dal\\cinema_chains.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\cinema_chains.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\Program.cs",
+              "RelativeDocumentMoniker": "DTO\\Program.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\Program.cs",
+              "RelativeToolTip": "DTO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T17:23:32.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DTO_BangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_BangLuong.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_BangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_BangLuong.cs",
+              "RelativeToolTip": "DTO\\DTO_BangLuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:30:43.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BUL_BangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_BangLuong.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_BangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_BangLuong.cs",
+              "RelativeToolTip": "BUL\\BUL_BangLuong.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:24:31.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BUL_ChamCong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChamCong.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_ChamCong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChamCong.cs",
+              "RelativeToolTip": "BUL\\BUL_ChamCong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T01:58:10.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DAL_BangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_BangLuong.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_BangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_BangLuong.cs",
+              "RelativeToolTip": "DAL\\DAL_BangLuong.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAADwvxgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:34:01.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DAL_ChamCong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChamCong.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_ChamCong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChamCong.cs",
+              "RelativeToolTip": "DAL\\DAL_ChamCong.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:44:07.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "XuatBangLuong.rpt",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatBangLuong.rpt",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatBangLuong.rpt",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatBangLuong.rpt",
+              "RelativeToolTip": "Cinema_Chains\\XuatBangLuong.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAIeSURBVDhPpZJNSFRRFMd/9973ZnIaswwiWvSFmyFNFyEUTlC4qDYptghaSOAmoY3QojZFVkLuIqZ2FhVCYGOLFhERRBs3MkP0IWmZ5geaOo06M76v28Ia581r1w/O4lzO\u002BZ9z7jnwP2itRamfGEzpUr\u002BczpYGX3yAxGBKu56nXc/T5SQGU/pfBWTgQQim5leYnFv2GcCF0/WBLgMCAFKKgAHce56GslF9Akquu0qKot3xepFC0BqvoTVeQ0tTDVXRcDHHJ/AnHyUlSkqSYoAH0/eJTzWgpMRQEtPwN\u002B3zTKUAMJTg5vwN2ORQKbew7GU5MnGw2FUpxt6OT61C6ONA9fBXj1O/LLpnryKlwciPMZbnsgBknSyNk3UMH/vgExD5vNW2Wlhrfj\u002Be23NrYOnkdEYSj4UZajhDxf4wM\u002BkZvj0Zg0XIDdgAJN\u002BNcq45JgBk5/X\u002B5KXbz7oMN3vlbsd2jsZCvEwVsPofExGVUNCQgULS8W0kwPnLD0Xy7YheyKzos73juvbiqD7U9UUf6K/Tq/k1bdmuth1XW7arn74ZCa6xr6ddh0MmVdEKmmIRtkYNTNPkUf0LLNtFqfXqSglMtfH3gUMqOJCe8KiuCrGr2qBg2TiOWx5WxDdQ36tJ/Xk2zOKqZHPI4/DuDAuLC\u002BzcsY1IZON4AE407hOUC\u002BTzVlvesq9lsrnan0src0Pp8e7hjxOvge99Pe250ti//Aa4Se8VLBKf0wAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-11-21T19:19:27.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_DangNhap.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DangNhap.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DangNhap.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DangNhap.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_DangNhap.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwIcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:06:23.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Program.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Program.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Program.cs",
+              "RelativeToolTip": "Cinema_Chains\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAD4vxIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:08:53.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DTO_ChamCong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChamCong.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_ChamCong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChamCong.cs",
+              "RelativeToolTip": "DTO\\DTO_ChamCong.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIA9wBwAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:33:17.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frm_TraCuuBangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:55:04.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Frm_TraCuuBangLuong.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuBangLuong.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuBangLuong.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuBangLuong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T19:53:52.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dal_KetNoi.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_KetNoi.cs",
+              "RelativeDocumentMoniker": "DAL\\dal_KetNoi.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_KetNoi.cs",
+              "RelativeToolTip": "DAL\\dal_KetNoi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:42:30.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "XuatBangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatBangLuong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatBangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatBangLuong.cs",
+              "RelativeToolTip": "Cinema_Chains\\XuatBangLuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T20:57:36.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Frm_BangLuong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_BangLuong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_BangLuong.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAEwL8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:38:49.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Frm_BangLuong.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_BangLuong.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:25:59.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Frm_BangLuong.Designer.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.Designer.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_BangLuong.Designer.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_BangLuong.Designer.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_BangLuong.Designer.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAEBVwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:17:37.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Cinema_Chains.dbml",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\Cinema_Chains.dbml",
+              "RelativeDocumentMoniker": "DAL\\Cinema_Chains.dbml",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\Cinema_Chains.dbml",
+              "RelativeToolTip": "DAL\\Cinema_Chains.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-11-21T12:06:35.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DAL_NhanVien.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_NhanVien.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_NhanVien.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_NhanVien.cs",
+              "RelativeToolTip": "DAL\\DAL_NhanVien.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAWwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:46:45.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Frm_ChamCong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ChamCong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_ChamCong.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAABRwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:07:19.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Frm_ChamCong.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ChamCong.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:21:27.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Frm_GiaoDienAdmin.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:06:25.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Frm_GiaoDienAdmin.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_GiaoDienAdmin.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienAdmin.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:06:22.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Frm_QuanLyPhim.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyPhim.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyPhim.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyPhim.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_QuanLyPhim.cs",
+              "ViewState": "AgIAAP0BAAAAAAAAAAAUwAcCAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:00:34.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Frm_NhaCungCap.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhaCungCap.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_NhaCungCap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_NhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:20:21.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Frm_QuanLyLichChieu.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ViewState": "AgIAAKYBAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:32:30.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Frm_NhaCungCap.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhaCungCap.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhaCungCap.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhaCungCap.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAIwNgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:20:20.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Frm_NhanVien.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhanVien.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhanVien.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAIwHABAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:45:15.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Frm_HopDongLD.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_HopDongLD.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_HopDongLD.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAcwP8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:19:35.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Frm_QuanLyRap_Phong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:57:28.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Frm_QuanLyRap_Phong.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyRap_Phong.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyRap_Phong.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyRap_Phong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:57:30.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DAL_Phong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Phong.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_Phong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Phong.cs",
+              "RelativeToolTip": "DAL\\DAL_Phong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:57:14.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DAL_Rap.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Rap.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_Rap.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Rap.cs",
+              "RelativeToolTip": "DAL\\DAL_Rap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:52:42.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DAL_Phim.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Phim.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_Phim.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Phim.cs",
+              "RelativeToolTip": "DAL\\DAL_Phim.cs",
+              "ViewState": "AgIAANEAAAAAglZSxnMSwBEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:57:10.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DAL_Kho.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Kho.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_Kho.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_Kho.cs",
+              "RelativeToolTip": "DAL\\DAL_Kho.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAtwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:11:49.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BUL_Kho.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Kho.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_Kho.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Kho.cs",
+              "RelativeToolTip": "BUL\\BUL_Kho.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwCwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:13:03.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "dal_Combo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_Combo.cs",
+              "RelativeDocumentMoniker": "DAL\\dal_Combo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_Combo.cs",
+              "RelativeToolTip": "DAL\\dal_Combo.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAtwNYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:20:01.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BUL_Combo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Combo.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_Combo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Combo.cs",
+              "RelativeToolTip": "BUL\\BUL_Combo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:13:48.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DTO_Rap.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Rap.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_Rap.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Rap.cs",
+              "RelativeToolTip": "DTO\\DTO_Rap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T00:52:36.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DAL_HoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_HoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_HoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_HoaDonDoAn.cs",
+              "RelativeToolTip": "DAL\\DAL_HoaDonDoAn.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAlwFoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:53:22.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Frm_DoAnNuocUong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "ViewState": "AgIAANQBAAAAAAAAAIAwwOIBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:09:53.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BUL_HoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_HoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_HoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_HoaDonDoAn.cs",
+              "RelativeToolTip": "BUL\\BUL_HoaDonDoAn.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAIA5wEIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:53:41.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DTO_Combo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Combo.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_Combo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Combo.cs",
+              "RelativeToolTip": "DTO\\DTO_Combo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:16:31.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Frm_DoAnNuocUong.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DoAnNuocUong.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_DoAnNuocUong.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_DoAnNuocUong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:07:59.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Frm_DatGhe.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DatGhe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DatGhe.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DatGhe.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_DatGhe.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAApwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:55:11.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Frm_DatGhe.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DatGhe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DatGhe.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_DatGhe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_DatGhe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:06:21.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DAL_MatHang.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_MatHang.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_MatHang.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_MatHang.cs",
+              "RelativeToolTip": "DAL\\DAL_MatHang.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAmwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:10:48.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "dal_ChiTietCombo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_ChiTietCombo.cs",
+              "RelativeDocumentMoniker": "DAL\\dal_ChiTietCombo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_ChiTietCombo.cs",
+              "RelativeToolTip": "DAL\\dal_ChiTietCombo.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAApwGYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:01:25.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DAL_ChiTietHoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChiTietHoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_ChiTietHoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChiTietHoaDonDoAn.cs",
+              "RelativeToolTip": "DAL\\DAL_ChiTietHoaDonDoAn.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAIAwwEEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:54:48.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BUL_ChiTietHoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChiTietHoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_ChiTietHoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChiTietHoaDonDoAn.cs",
+              "RelativeToolTip": "BUL\\BUL_ChiTietHoaDonDoAn.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAtwCwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:07:26.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Frm_NhapHang.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhapHang.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhapHang.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhapHang.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhapHang.cs",
+              "ViewState": "AgIAAEQCAAAAAAAAAIA9wFQCAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:45:55.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Frm_Combo.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_Combo.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_Combo.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_Combo.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_Combo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:59:25.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Frm_Combo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_Combo.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_Combo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_Combo.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_Combo.cs",
+              "ViewState": "AgIAACoCAAAAAAAAAAAowDoCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:59:29.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Frm_NhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_NhapHang.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhapHang.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_NhapHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_NhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:45:47.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Frm_GiaoDienNhanVien.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAlwBEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:18:16.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "dal_GiayPhep.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_GiayPhep.cs",
+              "RelativeDocumentMoniker": "DAL\\dal_GiayPhep.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\dal_GiayPhep.cs",
+              "RelativeToolTip": "DAL\\dal_GiayPhep.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:21:00.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Frm_QuanLyKho.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyKho.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyKho.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyKho.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyKho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T16:39:06.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BUS_NhanVien.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUS_NhanVien.cs",
+              "RelativeDocumentMoniker": "BUL\\BUS_NhanVien.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUS_NhanVien.cs",
+              "RelativeToolTip": "BUL\\BUS_NhanVien.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIA9wBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:56:34.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DAL_DoanhThu.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_DoanhThu.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_DoanhThu.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_DoanhThu.cs",
+              "RelativeToolTip": "DAL\\DAL_DoanhThu.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:19:51.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Frm_TraCuuHDDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAYwFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:19:12.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Frm_TraCuuHDDoAn.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuHDDoAn.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHDDoAn.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHDDoAn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:16:12.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Frm_TraCuuHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHoaDon.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:15:54.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "XuatPhieuNhap.rpt",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatPhieuNhap.rpt",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatPhieuNhap.rpt",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatPhieuNhap.rpt",
+              "RelativeToolTip": "Cinema_Chains\\XuatPhieuNhap.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANPSURBVDhPTZFNbxtVGIXPe\u002B/csceeGY8n49iOcdK0URwBaZsEooJLK4TUDTskFgixbX9Efwnij7BAglalzSIVAtSoUd18NW3sJNgZe8bzPZdFKsHZn0ePziEA2Lj/o7irTyqF\u002Bbk5x7KLBZUI/0s8DTJ36nuR7w6e/TyYPPrpe46lpRVI\u002BQMHQLc3PtKt\u002BtyNerP53bV2495MxfjCrhhdyzS6FVPvFrXSpsLVZS55mUpDb/bpn1Gvu\u002B5B0w45APrw\u002Bh3jg1brer3Z/KazUN\u002BwrfI1wygvGoa2aJS1Ra6IKwpT2qVSsS5znjEvHDu/PB71llp9BQCcgkoFrSDKpaJes8sVIlLSLKMsl8glZJpJSEmWZep1P8ytMMlz72DP//bhwyMGACgDOeVEjIERiDGChESCBK4cUYgpRVnCL4JEF6XSqjXrfDm/0F6Rt26pDACSJCYODlzikCGFTxO8wQGeJY/Q438jMy9o1imwxaZVaNqmWbVMbeFdzhg27iu\u002Bp/I0B2cSJCHhSx992UdP7mIrfILnye845rsQ5ZCqpmBGucg0IRgaAFtuLlfe5c7MJFYqQQoxTWP0kwH24h6O0n28Dl9he7qF7elTHKf7kCyGwjLi/NJWaXS6nxZ52jkJC5ulgWKV7AkdKgd0TIc4pROMR2NEfoCX/AWqtoVqrYYYCTJkAAB2d9UKP1m2w7ZTStOcyz9epbSzq2L/LcPA8yE9Bns0g\u002BWkgxv6GmaEBZUK4LhUYO0qHcw7bLddEwcNiwUCqgz\u002BceC\u002BacHvN2HGdazqN9F1buOmvQZDrUBw9T\u002BA7HeOs\u002BC0pwv/aL5G0/WFkmxodSmGK\u002BB7m1jEOu4sfIXPrn6OltlEURFQiMDVyw3YgweU7r18EUXeKFJ5ls/aQjZNDTVho5l3cNf6Gh9ba5gpOlCISyKSXCF5WX//fByPZJCEWRQjmgTIJJG0yiJt6FpgojpJIzEe\u002B7E7nHiu6wWuH0V\u002BnCQJ\u002Bu8BqclSxoQrJT\u002BOEjk2ixS0qjSqG9nrKEy2hyP/yeD84re3Z6NfT86Hj93R\u002BK/QC0913csUAPKqosSNauGk7ejPofIrukidkZb1B2fe1vDc246mvG8awmNKmko/lq7vuRf\u002B\u002BGxnZyf5F4jqfyCi0dBOAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-11-18T11:02:03.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Frm_TraCuuHoaDon.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_TraCuuHoaDon.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:03:15.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "XuatHoaDonDoAn.rpt",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatHoaDonDoAn.rpt",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatHoaDonDoAn.rpt",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatHoaDonDoAn.rpt",
+              "RelativeToolTip": "Cinema_Chains\\XuatHoaDonDoAn.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANPSURBVDhPTZFNbxtVGIXPe\u002B/csceeGY8n49iOcdK0URwBaZsEooJLK4TUDTskFgixbX9Efwnij7BAglalzSIVAtSoUd18NW3sJNgZe8bzPZdFKsHZn0ePziEA2Lj/o7irTyqF\u002Bbk5x7KLBZUI/0s8DTJ36nuR7w6e/TyYPPrpe46lpRVI\u002BQMHQLc3PtKt\u002BtyNerP53bV2495MxfjCrhhdyzS6FVPvFrXSpsLVZS55mUpDb/bpn1Gvu\u002B5B0w45APrw\u002Bh3jg1brer3Z/KazUN\u002BwrfI1wygvGoa2aJS1Ra6IKwpT2qVSsS5znjEvHDu/PB71llp9BQCcgkoFrSDKpaJes8sVIlLSLKMsl8glZJpJSEmWZep1P8ytMMlz72DP//bhwyMGACgDOeVEjIERiDGChESCBK4cUYgpRVnCL4JEF6XSqjXrfDm/0F6Rt26pDACSJCYODlzikCGFTxO8wQGeJY/Q438jMy9o1imwxaZVaNqmWbVMbeFdzhg27iu\u002Bp/I0B2cSJCHhSx992UdP7mIrfILnye845rsQ5ZCqpmBGucg0IRgaAFtuLlfe5c7MJFYqQQoxTWP0kwH24h6O0n28Dl9he7qF7elTHKf7kCyGwjLi/NJWaXS6nxZ52jkJC5ulgWKV7AkdKgd0TIc4pROMR2NEfoCX/AWqtoVqrYYYCTJkAAB2d9UKP1m2w7ZTStOcyz9epbSzq2L/LcPA8yE9Bns0g\u002BWkgxv6GmaEBZUK4LhUYO0qHcw7bLddEwcNiwUCqgz\u002BceC\u002BacHvN2HGdazqN9F1buOmvQZDrUBw9T\u002BA7HeOs\u002BC0pwv/aL5G0/WFkmxodSmGK\u002BB7m1jEOu4sfIXPrn6OltlEURFQiMDVyw3YgweU7r18EUXeKFJ5ls/aQjZNDTVho5l3cNf6Gh9ba5gpOlCISyKSXCF5WX//fByPZJCEWRQjmgTIJJG0yiJt6FpgojpJIzEe\u002B7E7nHiu6wWuH0V\u002BnCQJ\u002Bu8BqclSxoQrJT\u002BOEjk2ixS0qjSqG9nrKEy2hyP/yeD84re3Z6NfT86Hj93R\u002BK/QC0913csUAPKqosSNauGk7ejPofIrukidkZb1B2fe1vDc246mvG8awmNKmko/lq7vuRf\u002B\u002BGxnZyf5F4jqfyCi0dBOAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-11-17T03:01:55.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "XuatVe.rpt",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatVe.rpt",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatVe.rpt",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatVe.rpt",
+              "RelativeToolTip": "Cinema_Chains\\XuatVe.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANPSURBVDhPTZFNbxtVGIXPe\u002B/csceeGY8n49iOcdK0URwBaZsEooJLK4TUDTskFgixbX9Efwnij7BAglalzSIVAtSoUd18NW3sJNgZe8bzPZdFKsHZn0ePziEA2Lj/o7irTyqF\u002Bbk5x7KLBZUI/0s8DTJ36nuR7w6e/TyYPPrpe46lpRVI\u002BQMHQLc3PtKt\u002BtyNerP53bV2495MxfjCrhhdyzS6FVPvFrXSpsLVZS55mUpDb/bpn1Gvu\u002B5B0w45APrw\u002Bh3jg1brer3Z/KazUN\u002BwrfI1wygvGoa2aJS1Ra6IKwpT2qVSsS5znjEvHDu/PB71llp9BQCcgkoFrSDKpaJes8sVIlLSLKMsl8glZJpJSEmWZep1P8ytMMlz72DP//bhwyMGACgDOeVEjIERiDGChESCBK4cUYgpRVnCL4JEF6XSqjXrfDm/0F6Rt26pDACSJCYODlzikCGFTxO8wQGeJY/Q438jMy9o1imwxaZVaNqmWbVMbeFdzhg27iu\u002Bp/I0B2cSJCHhSx992UdP7mIrfILnye845rsQ5ZCqpmBGucg0IRgaAFtuLlfe5c7MJFYqQQoxTWP0kwH24h6O0n28Dl9he7qF7elTHKf7kCyGwjLi/NJWaXS6nxZ52jkJC5ulgWKV7AkdKgd0TIc4pROMR2NEfoCX/AWqtoVqrYYYCTJkAAB2d9UKP1m2w7ZTStOcyz9epbSzq2L/LcPA8yE9Bns0g\u002BWkgxv6GmaEBZUK4LhUYO0qHcw7bLddEwcNiwUCqgz\u002BceC\u002BacHvN2HGdazqN9F1buOmvQZDrUBw9T\u002BA7HeOs\u002BC0pwv/aL5G0/WFkmxodSmGK\u002BB7m1jEOu4sfIXPrn6OltlEURFQiMDVyw3YgweU7r18EUXeKFJ5ls/aQjZNDTVho5l3cNf6Gh9ba5gpOlCISyKSXCF5WX//fByPZJCEWRQjmgTIJJG0yiJt6FpgojpJIzEe\u002B7E7nHiu6wWuH0V\u002BnCQJ\u002Bu8BqclSxoQrJT\u002BOEjk2ixS0qjSqG9nrKEy2hyP/yeD84re3Z6NfT86Hj93R\u002BK/QC0913csUAPKqosSNauGk7ejPofIrukidkZb1B2fe1vDc246mvG8awmNKmko/lq7vuRf\u002B\u002BGxnZyf5F4jqfyCi0dBOAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-11-18T11:09:13.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "XuatTongDoanhThuTrongNhieuNam.rpt",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatTongDoanhThuTrongNhieuNam.rpt",
+              "RelativeDocumentMoniker": "Cinema_Chains\\XuatTongDoanhThuTrongNhieuNam.rpt",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\XuatTongDoanhThuTrongNhieuNam.rpt",
+              "RelativeToolTip": "Cinema_Chains\\XuatTongDoanhThuTrongNhieuNam.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANPSURBVDhPTZFNbxtVGIXPe\u002B/csceeGY8n49iOcdK0URwBaZsEooJLK4TUDTskFgixbX9Efwnij7BAglalzSIVAtSoUd18NW3sJNgZe8bzPZdFKsHZn0ePziEA2Lj/o7irTyqF\u002Bbk5x7KLBZUI/0s8DTJ36nuR7w6e/TyYPPrpe46lpRVI\u002BQMHQLc3PtKt\u002BtyNerP53bV2495MxfjCrhhdyzS6FVPvFrXSpsLVZS55mUpDb/bpn1Gvu\u002B5B0w45APrw\u002Bh3jg1brer3Z/KazUN\u002BwrfI1wygvGoa2aJS1Ra6IKwpT2qVSsS5znjEvHDu/PB71llp9BQCcgkoFrSDKpaJes8sVIlLSLKMsl8glZJpJSEmWZep1P8ytMMlz72DP//bhwyMGACgDOeVEjIERiDGChESCBK4cUYgpRVnCL4JEF6XSqjXrfDm/0F6Rt26pDACSJCYODlzikCGFTxO8wQGeJY/Q438jMy9o1imwxaZVaNqmWbVMbeFdzhg27iu\u002Bp/I0B2cSJCHhSx992UdP7mIrfILnye845rsQ5ZCqpmBGucg0IRgaAFtuLlfe5c7MJFYqQQoxTWP0kwH24h6O0n28Dl9he7qF7elTHKf7kCyGwjLi/NJWaXS6nxZ52jkJC5ulgWKV7AkdKgd0TIc4pROMR2NEfoCX/AWqtoVqrYYYCTJkAAB2d9UKP1m2w7ZTStOcyz9epbSzq2L/LcPA8yE9Bns0g\u002BWkgxv6GmaEBZUK4LhUYO0qHcw7bLddEwcNiwUCqgz\u002BceC\u002BacHvN2HGdazqN9F1buOmvQZDrUBw9T\u002BA7HeOs\u002BC0pwv/aL5G0/WFkmxodSmGK\u002BB7m1jEOu4sfIXPrn6OltlEURFQiMDVyw3YgweU7r18EUXeKFJ5ls/aQjZNDTVho5l3cNf6Gh9ba5gpOlCISyKSXCF5WX//fByPZJCEWRQjmgTIJJG0yiJt6FpgojpJIzEe\u002B7E7nHiu6wWuH0V\u002BnCQJ\u002Bu8BqclSxoQrJT\u002BOEjk2ixS0qjSqG9nrKEy2hyP/yeD84re3Z6NfT86Hj93R\u002BK/QC0913csUAPKqosSNauGk7ejPofIrukidkZb1B2fe1vDc246mvG8awmNKmko/lq7vuRf\u002B\u002BGxnZyf5F4jqfyCi0dBOAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-11-18T11:08:24.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Frm_TraCuuChiTietHDDoAn.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:22:03.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Frm_ReportViewXuatVe.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatVe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ReportViewXuatVe.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatVe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatVe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T10:55:43.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Frm_ThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ThongKe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ThongKe.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ThongKe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:57:16.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Frm_ThongKe.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ThongKe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ThongKe.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ThongKe.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_ThongKe.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:59:31.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Frm_ChartThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChartThongKe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ChartThongKe.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ChartThongKe.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ChartThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:07:28.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "BUL_DoanhThu.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_DoanhThu.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_DoanhThu.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_DoanhThu.cs",
+              "RelativeToolTip": "BUL\\BUL_DoanhThu.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:24:21.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CinemaChains.dbml",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\CinemaChains.dbml",
+              "RelativeDocumentMoniker": "Cinema_Chains\\CinemaChains.dbml",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\CinemaChains.dbml",
+              "RelativeToolTip": "Cinema_Chains\\CinemaChains.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-11-18T07:17:53.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Frm_ChartThongKe.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChartThongKe.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ChartThongKe.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChartThongKe.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_ChartThongKe.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwDoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:08:39.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Frm_ThongTinChiTietPhim.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ThongTinChiTietPhim.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ThongTinChiTietPhim.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ThongTinChiTietPhim.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ThongTinChiTietPhim.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:51:22.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DTO_DoanhThu.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_DoanhThu.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_DoanhThu.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_DoanhThu.cs",
+              "RelativeToolTip": "DTO\\DTO_DoanhThu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:19:06.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Frm_DangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DangNhap.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_DangNhap.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_DangNhap.cs [Design]",
+              "RelativeToolTip": "Cinema_Chains\\Frm_DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:06:21.671Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Frm_GiaoDienNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_GiaoDienNhanVien.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienNhanVien.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_GiaoDienNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:07:10.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Frm_TraCuu.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuu.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:09:40.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "BUL_ChiTietHoaDonCombo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChiTietHoaDonCombo.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_ChiTietHoaDonCombo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_ChiTietHoaDonCombo.cs",
+              "RelativeToolTip": "BUL\\BUL_ChiTietHoaDonCombo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:07:41.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "DTO_HoaDonVe.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_HoaDonVe.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_HoaDonVe.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_HoaDonVe.cs",
+              "RelativeToolTip": "DTO\\DTO_HoaDonVe.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:17:08.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "DTO_Phim.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Phim.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_Phim.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_Phim.cs",
+              "RelativeToolTip": "DTO\\DTO_Phim.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:13:41.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "BUL_Phim.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Phim.cs",
+              "RelativeDocumentMoniker": "BUL\\BUL_Phim.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\BUL_Phim.cs",
+              "RelativeToolTip": "BUL\\BUL_Phim.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T05:12:06.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Frm_TraCuu.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuu.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuu.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_TraCuu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T04:04:49.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Frm_TraCuuChiTietHDDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_TraCuuChiTietHDDoAn.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAIAwwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:22:40.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Frm_ReportViewXuatHoaDonDoAn.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:04:59.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Frm_ReportViewXuatHoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_ReportViewXuatHoaDonDoAn.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T03:05:09.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "DTO_QuanLyKho.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_QuanLyKho.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_QuanLyKho.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_QuanLyKho.cs",
+              "RelativeToolTip": "DTO\\DTO_QuanLyKho.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA8wBIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:11:29.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "bul_MatHang.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\bul_MatHang.cs",
+              "RelativeDocumentMoniker": "BUL\\bul_MatHang.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\BUL\\bul_MatHang.cs",
+              "RelativeToolTip": "BUL\\bul_MatHang.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA6wCUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T02:11:03.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "DAL_ChiTietHoaDonCombo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChiTietHoaDonCombo.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_ChiTietHoaDonCombo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_ChiTietHoaDonCombo.cs",
+              "RelativeToolTip": "DAL\\DAL_ChiTietHoaDonCombo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:55:42.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "DTO_ChiTietHoaDonCombo.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChiTietHoaDonCombo.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_ChiTietHoaDonCombo.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChiTietHoaDonCombo.cs",
+              "RelativeToolTip": "DTO\\DTO_ChiTietHoaDonCombo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:54:30.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "DTO_ChiTietHoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChiTietHoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_ChiTietHoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_ChiTietHoaDonDoAn.cs",
+              "RelativeToolTip": "DTO\\DTO_ChiTietHoaDonDoAn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:54:07.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "DTO_HoaDonDoAn.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_HoaDonDoAn.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_HoaDonDoAn.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_HoaDonDoAn.cs",
+              "RelativeToolTip": "DTO\\DTO_HoaDonDoAn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T01:52:58.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "DAL_HopDong.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_HopDong.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_HopDong.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\DAL_HopDong.cs",
+              "RelativeToolTip": "DAL\\DAL_HopDong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:49:49.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Frm_ChamCong.Designer.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.Designer.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_ChamCong.Designer.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_ChamCong.Designer.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_ChamCong.Designer.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAASwHIAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:28:17.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Frm_QuanLyLichChieu.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:32:29.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "DTO_NhanVien.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_NhanVien.cs",
+              "RelativeDocumentMoniker": "DTO\\DTO_NhanVien.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DTO\\DTO_NhanVien.cs",
+              "RelativeToolTip": "DTO\\DTO_NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:45:41.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Cinema_Chains.cs",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\Cinema_Chains.cs",
+              "RelativeDocumentMoniker": "DAL\\Cinema_Chains.cs",
+              "ToolTip": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\DAL\\Cinema_Chains.cs",
+              "RelativeToolTip": "DAL\\Cinema_Chains.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T19:55:49.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "Frm_HopDongLD.cs [Design]",
+              "DocumentMoniker": "D:\\NetC#project\\Nhom_5_Cinema_Chains_21_11_demmo\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_HopDongLD.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Nhom_5_Cinema_Chains_18_11\\Nhom_5_Cinema_Chains_18_11\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T16:19:31.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

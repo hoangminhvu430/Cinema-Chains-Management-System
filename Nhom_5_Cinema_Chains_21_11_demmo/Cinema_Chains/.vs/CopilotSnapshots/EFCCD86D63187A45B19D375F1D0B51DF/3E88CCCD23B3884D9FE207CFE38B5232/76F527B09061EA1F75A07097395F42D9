@@ -1,0 +1,136 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.Data.SqlClient;
+using CrystalDecisions.CrystalReports.Engine;
+using CrystalDecisions.Shared;
+using BUS_NhanVien = BUS.BUS_NhanVien;
+using DTO;
+
+namespace Cinema_Chains
+{
+    public partial class Frm_TraCuuBangLuong : Form
+    {
+        private readonly BUS_NhanVien busNV = new BUS_NhanVien();
+
+        public Frm_TraCuuBangLuong()
+        {
+            InitializeComponent();
+            // Wire events
+            btnTimKiem.Click += btnTimKiem_Click;
+            cboNhanVien.SelectedIndexChanged += cboNhanVien_SelectedIndexChanged;
+        }
+
+        private void Frm_TraCuuBangLuong_Load(object sender, EventArgs e)
+        {
+            LoadNhanVien();
+
+            // mặc định tháng hiện tại
+            dtpThang.Value = DateTime.Today;
+
+            UpdateMaNV();
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void crystalReportViewer1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void LoadNhanVien()
+        {
+            try
+            {
+                var list = busNV.GetDanhSachNhanVien();
+                cboNhanVien.DataSource = list;
+                cboNhanVien.DisplayMember = "HoTen";
+                cboNhanVien.ValueMember = "MaNV";
+                cboNhanVien.SelectedIndex = -1;
+            }
+            catch
+            {
+                // ignore loading errors
+            }
+        }
+
+        private void UpdateMaNV()
+        {
+            try
+            {
+                if (cboNhanVien.SelectedItem is DTO_NhanVien nv)
+                    lbMaNV.Text = nv.NVID;
+                else
+                    lbMaNV.Text = string.Empty;
+            }
+            catch
+            {
+                lbMaNV.Text = string.Empty;
+            }
+        }
+
+        private void cboNhanVien_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            UpdateMaNV();
+        }
+
+        private void btnTimKiem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                // Prepare report
+                ReportDocument rpt = new ReportDocument();
+                string rptPath = System.IO.Path.Combine(Application.StartupPath, "XuatBangLuong.rpt");
+                rpt.Load(rptPath);
+
+                // Connection info
+                string connStr = DAL.dal_KetNoi.GetConnStr();
+                SqlConnectionStringBuilder builder = new SqlConnectionStringBuilder(connStr);
+
+                ConnectionInfo connInfo = new ConnectionInfo
+                {
+                    ServerName = builder.DataSource,
+                    DatabaseName = builder.InitialCatalog,
+                    IntegratedSecurity = builder.IntegratedSecurity,
+                    UserID = builder.UserID,
+                    Password = builder.Password
+                };
+
+                foreach (Table tbl in rpt.Database.Tables)
+                {
+                    TableLogOnInfo logonInfo = tbl.LogOnInfo;
+                    logonInfo.ConnectionInfo = connInfo;
+                    tbl.ApplyLogOnInfo(logonInfo);
+                }
+
+                // Parameters: use MaNV (int), Thang, Nam
+                int thang = dtpThang.Value.Month;
+                int nam = dtpThang.Value.Year;
+                int maNV = 0;
+                if (cboNhanVien.SelectedItem is DTO_NhanVien nv)
+                    maNV = nv.MaNV;
+
+                // Set parameters if they exist in report
+                try { rpt.SetParameterValue("@Thang", thang); } catch { }
+                try { rpt.SetParameterValue("@Nam", nam); } catch { }
+                try { rpt.SetParameterValue("@MaNV", maNV); } catch { }
+
+                crpBangLuong.ReportSource = rpt;
+                crpBangLuong.Refresh();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Lỗi khi xuất báo cáo bảng lương: " + ex.Message, "Lỗi Crystal Report", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+    }
+}

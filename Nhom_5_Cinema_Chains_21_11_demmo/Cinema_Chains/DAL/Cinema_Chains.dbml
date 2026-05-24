@@ -1,0 +1,735 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Cinema_Chains" Class="Cinema_ChainsDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-LPTI80N\MINHVU;Initial Catalog=Cinema_Chains;Integrated Security=True;Trust Server Certificate=True" SettingsObjectName="DAL.Properties.Settings" SettingsPropertyName="Cinema_ChainsConnectionString4" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.BangLuong" Member="BangLuongs">
+    <Type Name="BangLuong">
+      <Column Name="MaLuong" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="BLID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TongGioTangCa" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TongPhutTre" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoNgayCong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Thang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Nam" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TongSoGioLam" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Column Name="LuongTong" Type="System.Double" DbType="Float NOT NULL" CanBeNull="false" />
+      <Association Name="NhanVien_BangLuong" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TheLoai" Member="TheLoais">
+    <Type Name="TheLoai">
+      <Column Name="MaTheLoai" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TLID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenTheLoai" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="TheLoai_Phim_TheLoai" Member="Phim_TheLoais" ThisKey="MaTheLoai" OtherKey="MaTheLoai" Type="Phim_TheLoai" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChamCong" Member="ChamCongs">
+    <Type Name="ChamCong">
+      <Column Name="MaCC" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Ngay" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="CaLam" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="TongGioTangCa" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="TongPhutTre" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="NhanVien_ChamCong" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChiTietCombo" Member="ChiTietCombos">
+    <Type Name="ChiTietCombo">
+      <Column Name="MaChiTietCombo" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HinhAnh" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Association Name="Combo_ChiTietCombo" Member="Combo" ThisKey="MaCombo" OtherKey="MaCombo" Type="Combo" IsForeignKey="true" />
+      <Association Name="MatHang_ChiTietCombo" Member="MatHang" ThisKey="MaHang" OtherKey="MaHang" Type="MatHang" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChiTietHoaDonCombo" Member="ChiTietHoaDonCombos">
+    <Type Name="ChiTietHoaDonCombo">
+      <Column Name="MaCTCombo" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CTCBID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Combo_ChiTietHoaDonCombo" Member="Combo" ThisKey="MaCombo" OtherKey="MaCombo" Type="Combo" IsForeignKey="true" />
+      <Association Name="HoaDonDoAn_ChiTietHoaDonCombo" Member="HoaDonDoAn" ThisKey="MaHDDoAn" OtherKey="MaHDDoAn" Type="HoaDonDoAn" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChiTietHoaDonDoAn" Member="ChiTietHoaDonDoAns">
+    <Type Name="ChiTietHoaDonDoAn">
+      <Column Name="MaCTDoAn" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CTDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="HoaDonDoAn_ChiTietHoaDonDoAn" Member="HoaDonDoAn" ThisKey="MaHDDoAn" OtherKey="MaHDDoAn" Type="HoaDonDoAn" IsForeignKey="true" />
+      <Association Name="MatHang_ChiTietHoaDonDoAn" Member="MatHang" ThisKey="MaHang" OtherKey="MaHang" Type="MatHang" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChiTietHoaDonVe" Member="ChiTietHoaDonVes">
+    <Type Name="ChiTietHoaDonVe">
+      <Column Name="MaCTVe" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CTVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHDVe" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Ghe" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Association Name="HoaDonVe_ChiTietHoaDonVe" Member="HoaDonVe" ThisKey="MaHDVe" OtherKey="MaHDVe" Type="HoaDonVe" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.ChiTietPhieuNhap" Member="ChiTietPhieuNhaps">
+    <Type Name="ChiTietPhieuNhap">
+      <Column Name="MaChiTietNhap" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CTPNID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="MatHang_ChiTietPhieuNhap" Member="MatHang" ThisKey="MaHang" OtherKey="MaHang" Type="MatHang" IsForeignKey="true" />
+      <Association Name="PhieuNhap_ChiTietPhieuNhap" Member="PhieuNhap" ThisKey="MaPhieuNhap" OtherKey="MaPhieuNhap" Type="PhieuNhap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Combo" Member="Combos">
+    <Type Name="Combo">
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CBID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Gia" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="HinhAnh" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Association Name="Combo_ChiTietCombo" Member="ChiTietCombos" ThisKey="MaCombo" OtherKey="MaCombo" Type="ChiTietCombo" />
+      <Association Name="Combo_ChiTietHoaDonCombo" Member="ChiTietHoaDonCombos" ThisKey="MaCombo" OtherKey="MaCombo" Type="ChiTietHoaDonCombo" />
+      <Association Name="Combo_HoaDonVe" Member="HoaDonVes" ThisKey="MaCombo" OtherKey="MaCombo" Type="HoaDonVe" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Ghe" Member="Ghes">
+    <Type Name="Ghe">
+      <Column Name="MaGhe" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="GID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoGhe" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="PhongChieu_Ghe" Member="PhongChieu" ThisKey="MaPhong" OtherKey="MaPhong" Type="PhongChieu" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.GiayPhepPhatHanh" Member="GiayPhepPhatHanhs">
+    <Type Name="GiayPhepPhatHanh">
+      <Column Name="MaGiayPhep" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="SoGiayPhep" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayCap" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="HanSuDung" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CoQuanCap" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaNPP" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="NhaPhanPhoi_GiayPhepPhatHanh" Member="NhaPhanPhoi" ThisKey="MaNPP" OtherKey="MaNPP" Type="NhaPhanPhoi" IsForeignKey="true" />
+      <Association Name="Phim_GiayPhepPhatHanh" Member="Phim" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HoaDonDoAn" Member="HoaDonDoAns">
+    <Type Name="HoaDonDoAn">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Association Name="HoaDonDoAn_ChiTietHoaDonCombo" Member="ChiTietHoaDonCombos" ThisKey="MaHDDoAn" OtherKey="MaHDDoAn" Type="ChiTietHoaDonCombo" />
+      <Association Name="HoaDonDoAn_ChiTietHoaDonDoAn" Member="ChiTietHoaDonDoAns" ThisKey="MaHDDoAn" OtherKey="MaHDDoAn" Type="ChiTietHoaDonDoAn" />
+      <Association Name="KhachHang_HoaDonDoAn" Member="KhachHang" ThisKey="MaKH" OtherKey="MaKH" Type="KhachHang" IsForeignKey="true" />
+      <Association Name="NhanVien_HoaDonDoAn" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HoaDonVe" Member="HoaDonVes">
+    <Type Name="HoaDonVe">
+      <Column Name="MaHDVe" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="HDVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="HoaDonVe_ChiTietHoaDonVe" Member="ChiTietHoaDonVes" ThisKey="MaHDVe" OtherKey="MaHDVe" Type="ChiTietHoaDonVe" />
+      <Association Name="Combo_HoaDonVe" Member="Combo" ThisKey="MaCombo" OtherKey="MaCombo" Type="Combo" IsForeignKey="true" />
+      <Association Name="KhachHang_HoaDonVe" Member="KhachHang" ThisKey="MaKH" OtherKey="MaKH" Type="KhachHang" IsForeignKey="true" />
+      <Association Name="LichChieu_HoaDonVe" Member="LichChieu" ThisKey="MaLichChieu" OtherKey="MaLichChieu" Type="LichChieu" IsForeignKey="true" />
+      <Association Name="NhanVien_HoaDonVe" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HopDong" Member="HopDongs">
+    <Type Name="HopDong">
+      <Column Name="MaHDLD" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="HDID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="LoaiHopDong" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NgayKy" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="NgayHetHan" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="LuongCoBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="PhuCap" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="NhanVien_HopDong" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.KhachHang" Member="KhachHangs">
+    <Type Name="KhachHang">
+      <Column Name="MaKH" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="GioiTinh" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="TRANGTHAI" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="DiemTichLuy" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="KhachHang_HoaDonDoAn" Member="HoaDonDoAns" ThisKey="MaKH" OtherKey="MaKH" Type="HoaDonDoAn" />
+      <Association Name="KhachHang_HoaDonVe" Member="HoaDonVes" ThisKey="MaKH" OtherKey="MaKH" Type="HoaDonVe" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Kho" Member="Khos">
+    <Type Name="Kho">
+      <Column Name="MaKho" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="KID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongTon" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="MatHang_Kho" Member="MatHang" ThisKey="MaHang" OtherKey="MaHang" Type="MatHang" IsForeignKey="true" />
+      <Association Name="Rap_Kho" Member="Rap" ThisKey="MaRap" OtherKey="MaRap" Type="Rap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.KhuyenMai" Member="KhuyenMais">
+    <Type Name="KhuyenMai">
+      <Column Name="MaKM" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="KMID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TieuDe" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="MoTa" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="PhanTramGiam" Type="System.Decimal" DbType="Decimal(5,2)" CanBeNull="true" />
+      <Column Name="NgayBatDau" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="NgayKetThuc" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Association Name="KhuyenMai_KhuyenMai_Phim" Member="KhuyenMai_Phims" ThisKey="MaKM" OtherKey="MaKM" Type="KhuyenMai_Phim" />
+    </Type>
+  </Table>
+  <Table Name="dbo.KhuyenMai_Phim" Member="KhuyenMai_Phims">
+    <Type Name="KhuyenMai_Phim">
+      <Column Name="MaKM" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Association Name="KhuyenMai_KhuyenMai_Phim" Member="KhuyenMai" ThisKey="MaKM" OtherKey="MaKM" Type="KhuyenMai" IsForeignKey="true" />
+      <Association Name="Phim_KhuyenMai_Phim" Member="Phim" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LichChieu" Member="LichChieus">
+    <Type Name="LichChieu">
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="LCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaPhong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioKetThuc" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GiaVe" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Association Name="LichChieu_HoaDonVe" Member="HoaDonVes" ThisKey="MaLichChieu" OtherKey="MaLichChieu" Type="HoaDonVe" />
+      <Association Name="Phim_LichChieu" Member="Phim" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim" IsForeignKey="true" />
+      <Association Name="PhongChieu_LichChieu" Member="PhongChieu" ThisKey="MaPhong" OtherKey="MaPhong" Type="PhongChieu" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.MatHang" Member="MatHangs">
+    <Type Name="MatHang">
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MHID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="LoaiHang" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="DonVi" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhap" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="HinhAnh" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="MatHang_ChiTietCombo" Member="ChiTietCombos" ThisKey="MaHang" OtherKey="MaHang" Type="ChiTietCombo" />
+      <Association Name="MatHang_ChiTietHoaDonDoAn" Member="ChiTietHoaDonDoAns" ThisKey="MaHang" OtherKey="MaHang" Type="ChiTietHoaDonDoAn" />
+      <Association Name="MatHang_ChiTietPhieuNhap" Member="ChiTietPhieuNhaps" ThisKey="MaHang" OtherKey="MaHang" Type="ChiTietPhieuNhap" />
+      <Association Name="MatHang_Kho" Member="Khos" ThisKey="MaHang" OtherKey="MaHang" Type="Kho" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NhaCungCap" Member="NhaCungCaps">
+    <Type Name="NhaCungCap">
+      <Column Name="MaNCC" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNCC" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Association Name="NhaCungCap_PhieuNhap" Member="PhieuNhaps" ThisKey="MaNCC" OtherKey="MaNCC" Type="PhieuNhap" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NhanVien" Member="NhanViens">
+    <Type Name="NhanVien">
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ChucVu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="CCCD" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MatKhau" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="NhanVien_BangLuong" Member="BangLuongs" ThisKey="MaNV" OtherKey="MaNV" Type="BangLuong" />
+      <Association Name="NhanVien_ChamCong" Member="ChamCongs" ThisKey="MaNV" OtherKey="MaNV" Type="ChamCong" />
+      <Association Name="NhanVien_HoaDonDoAn" Member="HoaDonDoAns" ThisKey="MaNV" OtherKey="MaNV" Type="HoaDonDoAn" />
+      <Association Name="NhanVien_HoaDonVe" Member="HoaDonVes" ThisKey="MaNV" OtherKey="MaNV" Type="HoaDonVe" />
+      <Association Name="NhanVien_HopDong" Member="HopDongs" ThisKey="MaNV" OtherKey="MaNV" Type="HopDong" />
+      <Association Name="NhanVien_PhieuNhap" Member="PhieuNhaps" ThisKey="MaNV" OtherKey="MaNV" Type="PhieuNhap" />
+      <Association Name="Rap_NhanVien" Member="Rap" ThisKey="MaRap" OtherKey="MaRap" Type="Rap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NhaPhanPhoi" Member="NhaPhanPhois">
+    <Type Name="NhaPhanPhoi">
+      <Column Name="MaNPP" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="PPID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNPP" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Association Name="NhaPhanPhoi_GiayPhepPhatHanh" Member="GiayPhepPhatHanhs" ThisKey="MaNPP" OtherKey="MaNPP" Type="GiayPhepPhatHanh" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PhanPhoiPhim" Member="PhanPhoiPhims">
+    <Type Name="PhanPhoiPhim">
+      <Column Name="MaPhanPhoi" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NgayBatDau" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="NgayKetThuc" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Association Name="Phim_PhanPhoiPhim" Member="Phim" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim" IsForeignKey="true" />
+      <Association Name="Rap_PhanPhoiPhim" Member="Rap" ThisKey="MaRap" OtherKey="MaRap" Type="Rap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PhieuNhap" Member="PhieuNhaps">
+    <Type Name="PhieuNhap">
+      <Column Name="MaPhieuNhap" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="PNID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayNhap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="MaNCC" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Association Name="PhieuNhap_ChiTietPhieuNhap" Member="ChiTietPhieuNhaps" ThisKey="MaPhieuNhap" OtherKey="MaPhieuNhap" Type="ChiTietPhieuNhap" />
+      <Association Name="NhaCungCap_PhieuNhap" Member="NhaCungCap" ThisKey="MaNCC" OtherKey="MaNCC" Type="NhaCungCap" IsForeignKey="true" />
+      <Association Name="NhanVien_PhieuNhap" Member="NhanVien" ThisKey="MaNV" OtherKey="MaNV" Type="NhanVien" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Phim" Member="Phims">
+    <Type Name="Phim">
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="PMID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="ThoiLuong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="HinhAnh" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="DaoDien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="DienVien" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="Phim_GiayPhepPhatHanh" Member="GiayPhepPhatHanhs" ThisKey="MaPhim" OtherKey="MaPhim" Type="GiayPhepPhatHanh" />
+      <Association Name="Phim_KhuyenMai_Phim" Member="KhuyenMai_Phims" ThisKey="MaPhim" OtherKey="MaPhim" Type="KhuyenMai_Phim" />
+      <Association Name="Phim_LichChieu" Member="LichChieus" ThisKey="MaPhim" OtherKey="MaPhim" Type="LichChieu" />
+      <Association Name="Phim_PhanPhoiPhim" Member="PhanPhoiPhims" ThisKey="MaPhim" OtherKey="MaPhim" Type="PhanPhoiPhim" />
+      <Association Name="Phim_Phim_TheLoai" Member="Phim_TheLoais" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim_TheLoai" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Phim_TheLoai" Member="Phim_TheLoais">
+    <Type Name="Phim_TheLoai">
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="MaTheLoai" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Association Name="Phim_Phim_TheLoai" Member="Phim" ThisKey="MaPhim" OtherKey="MaPhim" Type="Phim" IsForeignKey="true" />
+      <Association Name="TheLoai_Phim_TheLoai" Member="TheLoai" ThisKey="MaTheLoai" OtherKey="MaTheLoai" Type="TheLoai" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PhongChieu" Member="PhongChieus">
+    <Type Name="PhongChieu">
+      <Column Name="MaPhong" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="PCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhong" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SucChua" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="PhongChieu_Ghe" Member="Ghes" ThisKey="MaPhong" OtherKey="MaPhong" Type="Ghe" />
+      <Association Name="PhongChieu_LichChieu" Member="LichChieus" ThisKey="MaPhong" OtherKey="MaPhong" Type="LichChieu" />
+      <Association Name="Rap_PhongChieu" Member="Rap" ThisKey="MaRap" OtherKey="MaRap" Type="Rap" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Rap" Member="Raps">
+    <Type Name="Rap">
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="RPID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChi" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Association Name="Rap_Kho" Member="Khos" ThisKey="MaRap" OtherKey="MaRap" Type="Kho" />
+      <Association Name="Rap_NhanVien" Member="NhanViens" ThisKey="MaRap" OtherKey="MaRap" Type="NhanVien" />
+      <Association Name="Rap_PhanPhoiPhim" Member="PhanPhoiPhims" ThisKey="MaRap" OtherKey="MaRap" Type="PhanPhoiPhim" />
+      <Association Name="Rap_PhongChieu" Member="PhongChieus" ThisKey="MaRap" OtherKey="MaRap" Type="PhongChieu" />
+    </Type>
+  </Table>
+  <Function Name="dbo.sp_GetChiTietHoaDonCombo" Method="sp_GetChiTietHoaDonCombo">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_GetChiTietHoaDonComboResult">
+      <Column Name="MaCTCombo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CTCBID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Gia" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ThanhTien" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_XoaKho" Method="sp_XoaKho">
+    <Parameter Name="MaKho" Parameter="maKho" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.sp_GetChiTietHoaDonDoAn" Method="sp_GetChiTietHoaDonDoAn">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_GetChiTietHoaDonDoAnResult">
+      <Column Name="MaCTDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CTDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ThanhTien" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_HienThiTatCaHoaDonVe" Method="sp_HienThiTatCaHoaDonVe">
+    <ElementType Name="sp_HienThiTatCaHoaDonVeResult">
+      <Column Name="MaHDVe" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="LCID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PMID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DanhSachGhe" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayChiTietHoaDonDoAnTheoMaHD" Method="sp_LayChiTietHoaDonDoAnTheoMaHD">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayChiTietHoaDonDoAnTheoMaHDResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="SDTKhachHang" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaCTDoAn" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CTDAID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="MHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenMatHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="SoLuongMatHang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GiaMatHang" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="ThanhTienMatHang" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+      <Column Name="MaCTCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CTCBID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="CBID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="SoLuongCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GiaCombo" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="ThanhTienCombo" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayChiTietVeTheoMaHDVe" Method="sp_LayChiTietVeTheoMaHDVe">
+    <Parameter Name="MaHDVe" Parameter="maHDVe" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayChiTietVeTheoMaHDVeResult">
+      <Column Name="MaHDVe" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="DienThoai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioKetThuc" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhong" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CTVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="Ghe" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaVe" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="GiaCombo" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="TongTien" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayDanhSachChiTietPhieuNhap" Method="sp_LayDanhSachChiTietPhieuNhap">
+    <Parameter Name="MaPhieuNhap" Parameter="maPhieuNhap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayDanhSachChiTietPhieuNhapResult">
+      <Column Name="MaChiTietNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CTPNID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhap" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ThanhTien" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayDanhSachGiayPhepPhatHanh" Method="sp_LayDanhSachGiayPhepPhatHanh">
+    <ElementType Name="sp_LayDanhSachGiayPhepPhatHanhResult">
+      <Column Name="MaGiayPhep" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="SoGiayPhep" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayCap" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="HanSuDung" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="CoQuanCap" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="MaNPP" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenNPP" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayDanhSachKhoTheoRap" Method="sp_LayDanhSachKhoTheoRap">
+    <Parameter Name="MaRap" Parameter="maRap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayDanhSachKhoTheoRapResult">
+      <Column Name="MaKho" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="KID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="LoaiHang" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongTon" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayHoaDonDoAn" Method="sp_LayHoaDonDoAn">
+    <Parameter Name="MaNV" Parameter="maNV" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayHoaDonDoAnResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayLichChieuTheoPhim" Method="sp_LayLichChieuTheoPhim">
+    <Parameter Name="MaPhim" Parameter="maPhim" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayLichChieuTheoPhimResult">
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="LCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioKetThuc" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GiaVe" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="MaPhong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhong" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayLichChieuTheoPhim_TheoNgay" Method="sp_LayLichChieuTheoPhim_TheoNgay">
+    <Parameter Name="MaPhim" Parameter="maPhim" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Ngay" Parameter="ngay" Type="System.DateTime" DbType="Date" />
+    <ElementType Name="sp_LayLichChieuTheoPhim_TheoNgayResult">
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="LCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioKetThuc" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="GiaVe" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="MaPhong" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenPhong" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayTatCaHoaDonDoAn" Method="sp_LayTatCaHoaDonDoAn">
+    <ElementType Name="sp_LayTatCaHoaDonDoAnResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaNhanVien" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MaKhach" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_LayThongTinHoaDonDoAnTheoMaHD" Method="sp_LayThongTinHoaDonDoAnTheoMaHD">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_LayThongTinHoaDonDoAnTheoMaHDResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="SDTKhachHang" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_Report_ChiTietHoaDonDoAn" Method="sp_Report_ChiTietHoaDonDoAn">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_Report_ChiTietHoaDonDoAnResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="SDTKhach" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="EmailKhach" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LoaiChiTiet" Type="System.String" DbType="VarChar(5) NOT NULL" CanBeNull="false" />
+      <Column Name="MaItem" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenItem" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DonGia" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ThanhTien" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_ReportPhieuNhap_ByID" Method="sp_ReportPhieuNhap_ByID">
+    <Parameter Name="MaPhieuNhap" Parameter="maPhieuNhap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_ReportPhieuNhap_ByIDResult">
+      <Column Name="MaPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="PNID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayNhap" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="TrangThai" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="MaNCC" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NCCID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenNCC" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DiaChiNCC" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DienThoaiNCC" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaChiTietNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CTPNID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="MHID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DonVi" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhap" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ThanhTien" Type="System.Decimal" DbType="Decimal(29,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_ThongKeDoanhThu_TheoNam" Method="sp_ThongKeDoanhThu_TheoNam">
+    <Parameter Name="Nam" Parameter="nam" Type="System.Int32" DbType="Int" />
+    <Parameter Name="MaRap" Parameter="maRap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_ThongKeDoanhThu_TheoNamResult">
+      <Column Name="Thang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DoanhThu" Type="System.Decimal" DbType="Decimal(38,1) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_ThongKeSoLuongHang_TheoNam" Method="sp_ThongKeSoLuongHang_TheoNam">
+    <Parameter Name="Nam" Parameter="nam" Type="System.Int32" DbType="Int" />
+    <Parameter Name="MaRap" Parameter="maRap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_ThongKeSoLuongHang_TheoNamResult">
+      <Column Name="Thang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DoanhThu" Type="System.Decimal" DbType="Decimal(38,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_TimKiemHoaDonDoAn" Method="sp_TimKiemHoaDonDoAn">
+    <Parameter Name="TenNV" Parameter="tenNV" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="TenKH" Parameter="tenKH" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="NgayBatDau" Parameter="ngayBatDau" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="NgayKetThuc" Parameter="ngayKetThuc" Type="System.DateTime" DbType="DateTime" />
+    <ElementType Name="sp_TimKiemHoaDonDoAnResult">
+      <Column Name="MaHDDoAn" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDDAID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="MaKH" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_TimKiemHoaDonVe" Method="sp_TimKiemHoaDonVe">
+    <Parameter Name="TenKhachHang" Parameter="tenKhachHang" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="TenNhanVien" Parameter="tenNhanVien" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="TenPhim" Parameter="tenPhim" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="NgayBatDau" Parameter="ngayBatDau" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="NgayKetThuc" Parameter="ngayKetThuc" Type="System.DateTime" DbType="Date" />
+    <ElementType Name="sp_TimKiemHoaDonVeResult">
+      <Column Name="MaHDVe" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="HDVID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="KHID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenKhachHang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NVID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenNhanVien" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="MaLichChieu" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="LCID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="MaPhim" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PMID" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="TenPhim" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="NgayChieu" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GioBatDau" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="NgayLap" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PhuongThucThanhToan" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MaCombo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TenCombo" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="DanhSachGhe" Type="System.String" DbType="NVarChar(4000) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_TimKiemKho" Method="sp_TimKiemKho">
+    <Parameter Name="MaRap" Parameter="maRap" Type="System.Int32" DbType="Int" />
+    <Parameter Name="TenHang" Parameter="tenHang" Type="System.String" DbType="NVarChar(100)" />
+    <ElementType Name="sp_TimKiemKhoResult">
+      <Column Name="MaKho" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="KID" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+      <Column Name="MaRap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenRap" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuongTon" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_TinhTongTienPhieuNhap" Method="sp_TinhTongTienPhieuNhap">
+    <Parameter Name="MaPhieuNhap" Parameter="maPhieuNhap" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_TinhTongTienPhieuNhapResult">
+      <Column Name="MaPhieuNhap" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TongTienNhap" Type="System.Decimal" DbType="Decimal(38,0)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_GetDanhSachMatHangTrongHoaDon" Method="sp_GetDanhSachMatHangTrongHoaDon">
+    <Parameter Name="MaHDDoAn" Parameter="maHDDoAn" Type="System.Int32" DbType="Int" />
+    <ElementType Name="sp_GetDanhSachMatHangTrongHoaDonResult">
+      <Column Name="MaHang" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="TenHang" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="LoaiHang" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="DonVi" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaNhap" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="GiaBan" Type="System.Decimal" DbType="Decimal(18,0) NOT NULL" CanBeNull="false" />
+      <Column Name="SoLuong" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+</Database>
